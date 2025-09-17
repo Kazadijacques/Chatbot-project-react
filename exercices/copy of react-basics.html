@@ -15,11 +15,11 @@
     
 
   
-   const date = dayjs().format('MMMM D');
-   const today = <p>Today is {date}</p>;
+   const time = dayjs().format('HH:mm:ss');
+   const currentTime = <p>Current time: {time}</p>;
 
       const container = document.querySelector('.js-container');
-      ReactDOM.createRoot(container).render(today);
+      ReactDOM.createRoot(container).render(currentTime);
     </script>
   </body>
 </html>
