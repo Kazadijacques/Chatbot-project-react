@@ -15,11 +15,11 @@
     
 
   
-   console.log (dayjs().format('MMMM D'));
-    
+   const date = dayjs().format('MMMM D');
+   const today = <p>Today is {date}</p>;
 
       const container = document.querySelector('.js-container');
-      ReactDOM.createRoot(container).render();
+      ReactDOM.createRoot(container).render(today);
     </script>
   </body>
 </html>
